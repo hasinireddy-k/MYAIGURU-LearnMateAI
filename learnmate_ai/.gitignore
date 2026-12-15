@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.py[cod]\n.pytest_cache/\n.streamlit/secrets.toml\n.env\n.env.*\n!.env.example\ndata/*.db\ndata/*.sqlite\ndata/*.sqlite3\n.DS_Store\n
